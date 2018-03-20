@@ -2,6 +2,7 @@
 
 1. Identify the FEB application and form that you would like to monitor for reminder notifications.
 2. Launch the Registered Forms form in the Automatic Notifications application.
+![](https://github.com/ChrisDawes/FEBNotificationManager/blob/master/LaunchForm.png)
 3. Enter the ID of the application that you are going to monitor.
 4. Click the "+" button to add a new row to the "Stages and People to Notify" table.
 5. Enter the Form ID of the form that you are monitoring inside of the application (remember that an application can contain multiple forms).  This will trigger a service call to retrieve the field data of specified form.  Once the service completes click the "Show Form Fields" button to see the fields.  Use this as a reference to fill in the rest of the fields.
