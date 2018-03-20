@@ -1,4 +1,3 @@
-# How to register an application with the notification manger
 
 1. Identify the FEB application and form that you would like to monitor for reminder notifications.
 2. Launch the Registered Forms form in the Automatic Notifications application.
