@@ -1,5 +1,6 @@
 ## Utility Parameters
 Usage: NotificationManager [-options]
+
 **-host <host>** = The FEB server including the port(i.e. http://myserver.com:9080). Note: Do NOT include a trailing slash.
 
 **-context <context>** = The application context (i.e. forms-basic). Note: OPTIONAL, if not specified then "forms-basic" will be used. Do NOT include a preceding or trailing slash.
